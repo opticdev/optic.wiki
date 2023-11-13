@@ -3,7 +3,7 @@ This is a complete reference for the Optic CLI configuration (`optic.yml`) file.
 Each block below represents a top-level section within the `optic.yml` file.
 
 ## `external_refs`
-Configure how Optic resolves external `$ref`s in OpenAPI specs. Useful for authenticating `ref`s in private repos.
+Configure how Optic resolves external `$ref`s in OpenAPI specs. Useful for authenticating refs in private repos.
 
 ```yaml
 # optic.yml
