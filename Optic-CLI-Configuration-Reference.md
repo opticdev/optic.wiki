@@ -5,7 +5,8 @@ Each block below represents a top-level section within the `optic.yml` file.
 ## `external_refs`
 Configure how Optic resolves external `$ref`s in OpenAPI specs.
 
-```yaml filename=optic.yml
+```yaml
+# optic.yml
 external_refs:
   resolve_headers:
     # Add headers to `$ref`s matching the URL prefix.
@@ -19,7 +20,8 @@ View the [documentation](https://www.useoptic.com/docs/advanced-configuration-re
 ## `capture`
 Configure the `optic capture` command.
 
-```yaml filename=optic.yml
+```yaml
+# optic.yml
 capture:
   openapi.yml:
     server:
@@ -74,7 +76,8 @@ View the [documentation](https://www.useoptic.com/docs/capturing-traffic).
 ## `ruleset`
 Configure rules and styles for `optic diff|run`.
 
-```yaml filename=optic.yml
+```yaml
+# optic.yml
 ruleset:
   # Prevent breaking changes.
   - "breaking-changes"
