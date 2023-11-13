@@ -49,7 +49,7 @@ capture:
           method: POST                                   # Optional: default: GET
           headers:                                       # Optional
             content-type: application/json;charset=UTF-8 # If omitted, this is the default
-          data:                                           # Optional: If omitted on a POST request, default: {}
+          data:                                          # Optional: If omitted on a POST request, default: {}
             name: Hank
  
     config:
