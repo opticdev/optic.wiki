@@ -1,10 +1,10 @@
 This is a complete reference for the Optic CLI configuration (`optic.yml`) file. Templating with [Handlebars](https://handlebarsjs.com) is supported. See the [docs](https://www.useoptic.com/docs/advanced-configuration-reference#templating-opticyml) for details.
 
 ```yaml filename=optic.yml
-# Configure how Optic resolves external `$ref`s in OpenAPI specs 
+# Configure how Optic resolves external `$ref`s in OpenAPI specs.
 external_refs:
   resolve_headers:
-    # Add headers to `$refs` matching a URL prefix.
+    # Add headers to `$ref`s matching the URL prefix.
     - url_prefix: 'https://gitlab.com'
       headers:
         Authorization: 'Bearer {{TOKEN}}'
@@ -54,15 +54,15 @@ capture:
             name: Hank
  
     config:
-      # The number of parallel requests to make when using 'requests.send'
+      # The number of parallel requests to make when using 'requests.send'.
       # (Optional) default: 4
       request_concurrency: 4
 
 ruleset:
-  # Prevent breaking changes
+  # Prevent breaking changes.
   - "breaking-changes"
 
-  # Enforce naming conventions in your API
+  # Enforce naming conventions in your API.
   - naming:
       required_on: always
       requestHeaders: Capital-Param-Case
@@ -71,13 +71,13 @@ ruleset:
       pathComponents:  param-case
       queryParameters: snake_case
 
-  # Require your OpenAPI has examples, and that those examples match the schema
+  # Require your OpenAPI has examples, and that those examples match the schema.
   - examples:
       required_on: always
       require_request_examples: true
       require_response_examples: true
       require_parameter_examples: true
-      # (Optional) allow certain operations do not need examples
+      # (Optional) allow certain operations do not need examples.
       exclude_operations_with_extension: x-legacy-api
 
   - documentation:
@@ -86,11 +86,11 @@ ruleset:
       require_operation_summary: true
       require_operation_description: true
       require_operation_id: true
-      # (Optional) allow certain operations do not need examples
+      # (Optional) allow certain operations do not need examples.
       exclude_operations_with_extension: x-legacy-api
 
   - spectral:
-      # Remote URLs and local paths are supported
+      # Remote URLs and local paths are supported.
       always:
         - https://www.apistyleguides.dev/api/url-style-guides/3ba0b4a
       added:
