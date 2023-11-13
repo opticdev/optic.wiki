@@ -61,6 +61,7 @@ capture:
 ruleset:
   # Prevent breaking changes
   - "breaking-changes"
+
   # Enforce naming conventions in your API
   - naming:
       required_on: always
@@ -69,6 +70,7 @@ ruleset:
       properties: Capital-Param-Case
       pathComponents:  param-case
       queryParameters: snake_case
+
   # Require your OpenAPI has examples, and that those examples match the schema
   - examples:
       required_on: always
@@ -77,6 +79,7 @@ ruleset:
       require_parameter_examples: true
       # (optional) allow certain operations do not need examples
       exclude_operations_with_extension: x-legacy-api
+
   - documentation:
       required_on: always
       require_property_descriptions: true
@@ -85,6 +88,7 @@ ruleset:
       require_operation_id: true
       # (optional) allow certain operations do not need examples
       exclude_operations_with_extension: x-legacy-api
+
   - spectral:
       # You can also point this at your own `spectral.yaml` file!
       always:
