@@ -58,11 +58,11 @@ capture:
  
       # Use Optic to generate requests.
       send:
-        - path: /users/create                            # Required
-          method: POST                                   # Optional: default: GET
-          headers:                                       # Optional
-            content-type: application/json;charset=UTF-8 # If omitted, this is the default
-          data:                                          # Optional: If omitted on a POST request, default: {}
+        - path: /users/create                            # (Required)
+          method: POST                                   # (Optional): default: GET
+          headers:                                       # (Optional)
+            content-type: application/json;charset=UTF-8 # (Optional): If omitted, `content-type` is added with this default
+          data:                                          # (Optional): If omitted on a POST request, default: {}
             name: Hank
  
     config:
