@@ -1,1 +1,0 @@
-Optic reference documentation.
