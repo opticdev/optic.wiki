@@ -14,11 +14,11 @@ capture:
   openapi.yml:
     server:
       # The command to run your server.
-      # Optional: If omitted, Optic assumes the server is running or started elsewhere.
+      # (Optional) If omitted, Optic assumes the server is running or started elsewhere.
       command: your-server-command
  
       # The url where your server can be reached once running.
-      # Required: Can be overridden with '--server-override'.
+      # (Required) Can be overridden with '--server-override'.
       url: http://localhost:8080
  
       # A readiness endpoint for Optic to validate before sending requests.
@@ -26,11 +26,11 @@ capture:
       ready_endpoint: /
  
       # The interval to check 'ready_endpoint', in ms.
-      # Optional: default: 1000
+      # (Optional) default: 1000
       ready_interval: 1000
  
       # The length of time in ms to wait for a successful ready check to occur.
-      # Optional: default: 10_000, 10 seconds
+      # (Optional) default: 10_000, 10 seconds
       ready_timeout: 10_000
  
     # One of 'requests.run' or 'requests.send' is required. Both is OK.
@@ -41,7 +41,7 @@ capture:
         command: your-test-command
  
         # The name of the environment variable injected into the env of 'command' that contains the address of the Optic proxy.
-        # Optional: default: OPTIC_PROXY
+        # (Optional) default: OPTIC_PROXY
         proxy_variable: OPTIC_PROXY
  
       # Use Optic to generate requests.
@@ -54,8 +54,8 @@ capture:
             name: Hank
  
     config:
-      # The number of parallel requests to make when using 'requests.send'.
-      # Optional: default: 4
+      # The number of parallel requests to make when using 'requests.send'
+      # (Optional) default: 4
       request_concurrency: 4
 
 ruleset:
@@ -77,7 +77,7 @@ ruleset:
       require_request_examples: true
       require_response_examples: true
       require_parameter_examples: true
-      # (optional) allow certain operations do not need examples
+      # (Optional) allow certain operations do not need examples
       exclude_operations_with_extension: x-legacy-api
 
   - documentation:
@@ -86,11 +86,11 @@ ruleset:
       require_operation_summary: true
       require_operation_description: true
       require_operation_id: true
-      # (optional) allow certain operations do not need examples
+      # (Optional) allow certain operations do not need examples
       exclude_operations_with_extension: x-legacy-api
 
   - spectral:
-      # You can also point this at your own `spectral.yaml` file!
+      # Remote URLs and local paths are supported
       always:
         - https://www.apistyleguides.dev/api/url-style-guides/3ba0b4a
       added:
