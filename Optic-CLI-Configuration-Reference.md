@@ -14,6 +14,8 @@ external_refs:
         Authorization: 'Bearer {{TOKEN}}'
 ```
 
+View the [documentation](https://www.useoptic.com/docs/advanced-configuration-reference#loading-private-refs-in-an-openapi-specification).
+
 ## `capture`
 Configure the `optic capture` command.
 
@@ -67,6 +69,8 @@ capture:
       request_concurrency: 4
 ```
 
+View the [documentation](https://www.useoptic.com/docs/capturing-traffic).
+
 ## `ruleset`
 Configure rules and styles for `optic diff|run`.
 
@@ -109,3 +113,5 @@ ruleset:
       added:
         - ./spectral.yml
 ```
+
+View the [documentation](https://www.useoptic.com/docs/style-guides).
