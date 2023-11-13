@@ -1,2 +1,2 @@
 - [Home](https://useoptic.com)
-- [Primary Documentation](https://useoptic.com/docs)
+- [Documentation](https://useoptic.com/docs)
