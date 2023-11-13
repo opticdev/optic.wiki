@@ -4,8 +4,7 @@ This is a complete reference for the Optic CLI configuration (`optic.yml`) file.
 # Configure how `optic run` resolves external `$refs` in OpenAPI specs 
 external_refs:
   resolve_headers:
-    # Add headers to `$refs` matching a URL prefix. Handlebar templates are supported. For details,
-    # https://www.useoptic.com/docs/advanced-configuration-reference#templating-opticyml
+    # Add headers to `$refs` matching a URL prefix.
     - url_prefix: 'https://gitlab.com'
       headers:
         Authorization: 'Bearer {{TOKEN}}'
