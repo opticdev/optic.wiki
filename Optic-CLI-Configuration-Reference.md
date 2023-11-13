@@ -12,18 +12,21 @@ external_refs:
 capture:
   # The path to your OpenAPI spec
   openapi.yml:
-
     # The `server` block describes how to run your API.
     server:
       # OPTIONAL: The command to start your API. If omitted, it is assumed
       # your API is already running or will be started externally.
       command: go run main.go
+
       # REQUIRED: The URL where your API is accepting requests.
       url: http://localhost:8080
+
       # OPTIONAL: The path to perform readiness checking against.
       ready_endpoint: /
+
       # OPTIONAL: The interval to perform readiness checks.
       ready_interval: 250 # ms
+
       # OPTIONAL: The length of time to wait for a successful readiness check.
       ready_timeout: 5_000 # ms
 
