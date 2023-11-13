@@ -17,7 +17,7 @@ external_refs:
 ## `capture`
 Configure the `optic capture` command.
 
-```
+```yaml filename=optic.yml
 capture:
   openapi.yml:
     server:
@@ -70,7 +70,7 @@ capture:
 ## `ruleset`
 Configure rules and styles for `optic diff|run`.
 
-```
+```yaml filename=optic.yml
 ruleset:
   # Prevent breaking changes.
   - "breaking-changes"
