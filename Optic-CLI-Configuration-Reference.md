@@ -1,6 +1,14 @@
 This is a complete reference for the Optic CLI configuration (`optic.yml`) file. Templating with [Handlebars](https://handlebarsjs.com) is supported. See the [docs](https://www.useoptic.com/docs/advanced-configuration-reference#templating-opticyml) for details.
 
 ```yaml filename=optic.yml
+# Configure how Optic resolves external `$refs` in OpenAPI specs 
+external_refs:
+  resolve_headers:
+    # Add headers to `$refs` matching a URL prefix.
+    - url_prefix: 'https://gitlab.com'
+      headers:
+        Authorization: 'Bearer {{TOKEN}}'
+
 # Configure `optic capture`
 capture:
   openapi.yml:
@@ -50,19 +58,9 @@ capture:
       # Optional: default: 4
       request_concurrency: 4
 
-# Configure how Optic resolves external `$refs` in OpenAPI specs 
-external_refs:
-  resolve_headers:
-    # Add headers to `$refs` matching a URL prefix.
-    - url_prefix: 'https://gitlab.com'
-      headers:
-        Authorization: 'Bearer {{TOKEN}}'
-
-# Configure rules and styles for `optic diff|run`
 ruleset:
   # Prevent breaking changes
   - "breaking-changes"
-
   # Enforce naming conventions in your API
   - naming:
       required_on: always
@@ -71,7 +69,6 @@ ruleset:
       properties: Capital-Param-Case
       pathComponents:  param-case
       queryParameters: snake_case
-
   # Require your OpenAPI has examples, and that those examples match the schema
   - examples:
       required_on: always
@@ -80,7 +77,6 @@ ruleset:
       require_parameter_examples: true
       # (optional) allow certain operations do not need examples
       exclude_operations_with_extension: x-legacy-api
-
   - documentation:
       required_on: always
       require_property_descriptions: true
@@ -89,7 +85,6 @@ ruleset:
       require_operation_id: true
       # (optional) allow certain operations do not need examples
       exclude_operations_with_extension: x-legacy-api
-
   - spectral:
       # You can also point this at your own `spectral.yaml` file!
       always:
