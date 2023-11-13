@@ -1,15 +1,23 @@
 This is a complete reference for the Optic CLI configuration (`optic.yml`) file. Templating with [Handlebars](https://handlebarsjs.com) is supported. See the [docs](https://www.useoptic.com/docs/advanced-configuration-reference#templating-opticyml) for details.
 
+Each block below represents a top-level section within the `optic.yml` file.
+
+## `external_refs`
+Configure how Optic resolves external `$ref`s in OpenAPI specs.
+
 ```yaml filename=optic.yml
-# Configure how Optic resolves external `$ref`s in OpenAPI specs.
 external_refs:
   resolve_headers:
     # Add headers to `$ref`s matching the URL prefix.
     - url_prefix: 'https://gitlab.com'
       headers:
         Authorization: 'Bearer {{TOKEN}}'
+```
 
-# Configure `optic capture`
+## `capture`
+Configure the `optic capture` command.
+
+```
 capture:
   openapi.yml:
     server:
@@ -57,8 +65,12 @@ capture:
       # The number of parallel requests to make when using 'requests.send'.
       # (Optional) default: 4
       request_concurrency: 4
+```
 
-# Configure rules and styles for `optic diff|run`.
+## `ruleset`
+Configure rules and styles for `optic diff|run`.
+
+```
 ruleset:
   # Prevent breaking changes.
   - "breaking-changes"
