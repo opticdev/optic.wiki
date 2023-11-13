@@ -1,1 +1,1 @@
-Welcome to the optic wiki!
+Optic reference documentation.
