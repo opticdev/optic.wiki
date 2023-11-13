@@ -58,6 +58,7 @@ capture:
       # (Optional) default: 4
       request_concurrency: 4
 
+# Configure rules and styles for `optic diff|run`.
 ruleset:
   # Prevent breaking changes.
   - "breaking-changes"
