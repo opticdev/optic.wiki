@@ -31,33 +31,21 @@ capture:
       ready_timeout: 5_000 # ms
 
     # The `requests` block describes how Optic should generate requests to your API.
+    # One or both of `requests.run` and `requests.send` are required.
     requests:
-      ##############################################################
-      # Only one of the following run blocks can be used at a time #
-      ##############################################################
 
+      # Run a command that generates traffic.
       run:
-        command: go test ./... -count=1
+        # This could be your tests, a script, etc., that generates traffic to Optic.
+        command: go test ./...
 
-      # run:
-      #   command: sh examples/curl/curl.sh
-
-      # run:
-      #   command: sh examples/httpie/httpie.sh
-
-      # run:
-      #   command: hurl examples/hurl/*.hurl
-      #   proxy_variable: HURL_OPTIC_PROXY
-
-      # run:
-      #   command: hopp test -e examples/hoppscotch/optic.env.json examples/hoppscotch/optic-example-collection.json
-
-      # the requests below will be made by Optic and are equivalent to the requests.run examples above
-      # send:
-      #   - path: /
-      #   - path: /users
-      #   - path: /users/create
-      #     method: POST
-      #     data:
-      #       name: Hank
+      # Have Optic make requests directly.
+      send:
+        - path: /users/create               # Required
+          method: POST                      # Optional, default "GET"
+          data:                             # Optional
+            name: Hank
+          headers:                          # Optional
+            authorization: bearer {{TOKEN}}
+            content-type: application/json  # If omitted, defaults to "application/json; charset=UTF-8"
 ```
