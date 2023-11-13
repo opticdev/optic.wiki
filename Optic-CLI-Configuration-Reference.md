@@ -1,4 +1,4 @@
-This is a complete reference for the Optic CLI configuration (`optic.yml`) file.
+This is a complete reference for the Optic CLI configuration (`optic.yml`) file. Handlebars templating is supported. Templating with [Handlebars](https://handlebarsjs.com) is supported. See the [docs](https://www.useoptic.com/docs/advanced-configuration-reference#templating-opticyml) for details.
 
 ```yaml filename=optic.yml
 # Configure how `optic run` resolves external `$refs` in OpenAPI specs 
