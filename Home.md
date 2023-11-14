@@ -1,1 +1,1 @@
-Optic reference documentation.
+Optic reference documentation. For everything else, see our [docs](https://useoptic.com/docs).
