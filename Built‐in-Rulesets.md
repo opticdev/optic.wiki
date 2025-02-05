@@ -2,7 +2,13 @@
 
 The Optic CLI includes several powerful rulesets and support for running custom [Spectral rulesets](https://github.com/stoplightio/spectral). 
 
-The easiest way to configure your ruleset is to add an `optic.yml` file to your repository. 
+The easiest way to configure your ruleset is to add an `optic.yml` file to your repository and configure the the built-in rulesets
+
+- [Prevent breaking changes](Prevent-Breaking-Changes)
+- [Require Descriptions](Require-Descriptions)
+- [Consistent Naming](Consistent-Naming)
+- [Examples are accurate](Examples-are-accurate)
+- [Running Spectral Rules](Running-Spectral-Rules)
 
 ```yaml
 ruleset:
