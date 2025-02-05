@@ -1,4 +1,7 @@
+## Generate and update OpenAPI with Test Traffic
  
+## Prevent breaking changes and enforce API standards
+
 [[Diff-and-Lint-OpenAPI]]
 
 [[Built‐in-Rulesets]]
