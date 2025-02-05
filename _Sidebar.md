@@ -4,3 +4,4 @@
 [[Built‐in-Rulesets]]
 
 - [[Breaking-Changes]]
+- [[Require-Descriptions]]
