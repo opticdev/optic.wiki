@@ -4,6 +4,8 @@
 
 [Using Optic Capture with Postman](Using-Optic-Capture-with-Postman)
 
+[Using Optic Capture with HAR](Using-Optic-Capture-with-HAR)
+
 **Breaking Change and Style Checks**
 
 [[Diff-and-Lint-OpenAPI]]
