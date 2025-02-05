@@ -34,5 +34,3 @@ optic diff \
 https://raw.githubusercontent.com/opticdev/bookstore-example/89c9a67935c850c1051059f4c719ef433dea8cc0/openapi.yml \
 https://raw.githubusercontent.com/opticdev/bookstore-example/ac5f3c55a6f7f27c482a557563686d0328dafb55/openapi.yml
 ```
-
-## Next: Customize Lint Rules & Breaking Change Checks
