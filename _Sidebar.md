@@ -1,6 +1,6 @@
 **Generate OpenAPI from Traffic** 
 
-[wip migrating] 
+[Using Optic Capture](Using-Optic-Capture)
 
 **Breaking Change and Style Checks**
 
