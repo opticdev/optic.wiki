@@ -1,7 +1,4 @@
-
-<div style="width: 250px"> 
-![245871608-fd6cdd7f-c147-467b-9517-84232baa898f](https://github.com/user-attachments/assets/f873db1e-59b3-4b0e-a2d5-cb58d79875a7)
-</div>
+<img src="https://github.com/user-attachments/assets/f873db1e-59b3-4b0e-a2d5-cb58d79875a7" width="460">
 
 ## `optic diff`
 
@@ -38,6 +35,4 @@ https://raw.githubusercontent.com/opticdev/bookstore-example/89c9a67935c850c1051
 https://raw.githubusercontent.com/opticdev/bookstore-example/ac5f3c55a6f7f27c482a557563686d0328dafb55/openapi.yml
 ```
 
----
-
-# Next: Customize Lint Rules & Breaking Change Checks
+## Next: Customize Lint Rules & Breaking Change Checks
