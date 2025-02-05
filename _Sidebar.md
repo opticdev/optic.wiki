@@ -2,6 +2,8 @@
 
 [Using Optic Capture with Tests](Using-Optic-Capture-with-Integration-Tests)
 
+[Using Optic Capture with Postman](Using-Optic-Capture-with-Postman)
+
 **Breaking Change and Style Checks**
 
 [[Diff-and-Lint-OpenAPI]]
