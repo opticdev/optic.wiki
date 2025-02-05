@@ -1,6 +1,10 @@
 **Generate OpenAPI from Traffic** 
 
-[wip migrating] 
+[Using Optic Capture with Tests](Using-Optic-Capture-with-Integration-Tests)
+
+[Using Optic Capture with Postman](Using-Optic-Capture-with-Postman)
+
+[Using Optic Capture with HAR](Using-Optic-Capture-with-HAR)
 
 **Breaking Change and Style Checks**
 
