@@ -5,4 +5,5 @@
 
 - [Prevent breaking changes](Prevent-Breaking-Changes)
 - [Require Descriptions](Require-Descriptions)
+- [Consistent Naming](Consistent-Naming)
 - [Examples are accurate](Examples-are-accurate)
