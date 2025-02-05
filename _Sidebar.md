@@ -7,3 +7,4 @@
 - [Require Descriptions](Require-Descriptions)
 - [Consistent Naming](Consistent-Naming)
 - [Examples are accurate](Examples-are-accurate)
+- [Running Spectral Rules](Running-Spectral-Rules)
