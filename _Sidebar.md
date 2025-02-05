@@ -1,3 +1,6 @@
+**Generate OpenAPI from Traffic** 
+
+**Breaking Change and Style Checks**
 
 [[Diff-and-Lint-OpenAPI]]
 
@@ -8,3 +11,5 @@
 - [Consistent Naming](Consistent-Naming)
 - [Examples are accurate](Examples-are-accurate)
 - [Running Spectral Rules](Running-Spectral-Rules)
+
+[Building Custom Rulesets](Building-Custom-Rulesets)
