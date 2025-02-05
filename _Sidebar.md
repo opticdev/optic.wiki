@@ -1,6 +1,6 @@
 **Generate OpenAPI from Traffic** 
 
-[Using Optic Capture](Using-Optic-Capture)
+[Using Optic Capture with Tests](Using-Optic-Capture-with-Integration-Tests)
 
 **Breaking Change and Style Checks**
 
