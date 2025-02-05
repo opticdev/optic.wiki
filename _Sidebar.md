@@ -3,6 +3,6 @@
 
 [[Built‐in-Rulesets]]
 
-- [[Breaking-Changes]]
-- [[Require-Descriptions]]
-- [[Examples are accurate]]
+- [Prevent breaking changes](Prevent-Breaking-Changes)
+- [Require Descriptions](Require-Descriptions)
+- [Examples are accurate](Examples-are-accurate)
